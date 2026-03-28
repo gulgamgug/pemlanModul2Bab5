@@ -28,5 +28,15 @@ public class MainAritmatika {
         // memanggil method NON-static harus melalui objek
         Aritmatika a = new Aritmatika();
         a.hitungPenjumlahan(value1, value2);
+
+        System.out.print("masukkan nilai pembagian 1 (string) : ");
+        String strNil1 = in.next();
+        System.out.print("masukkan nilai pembagian 2 (string) : ");
+        String strNil2 = in.next();
+        
+        double hasilPembagian = a.hitungPembagian(strNil1, strNil2);
+
+        System.out.println("nilai pembagian adalah : " + hasilPembagian);
+
     }
 }
